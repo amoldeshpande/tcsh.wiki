@@ -11,7 +11,7 @@ alias precmd "source ~/gitprompt.csh"
 There's something goofy about backticks and double quotes, which I'll debug some day.
 ```
 # inspired by https://gist.github.com/nicwolff/2925803
-# though I couldn't get Sourcetree's git and windows tcsh to play nice, so here's a windows-only way to do it.
+# though I couldn't get Sourcetree's bash and windows tcsh to play nice, so here's a windows-only way to do it.
 setenv GIT_BRANCH_CMD "cmd /c ~/gitprompt.cmd 2>NUL"
 set branch_exists = `$GIT_BRANCH_CMD`
 if ("$branch_exists" != "" ) then

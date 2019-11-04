@@ -16,9 +16,9 @@ There's something goofy about backticks and double quotes, which I'll debug some
 setenv GIT_BRANCH_CMD "cmd /c ~/gitprompt.cmd 2>NUL"
 set branch_exists = `$GIT_BRANCH_CMD`
 if ("$branch_exists" != "" ) then
-set prompt="%B%{\033[38;30m%}%c03(%{\033[91m%}$branch_exists%{\033[38;30m%})[%P]\>%{\033[0m%}%b"
+set prompt="%B%{\033[94m%}%c03(%{\033[91m%}$branch_exists%{\033[38;30m%})[%P]%{\033[0m%}%b\>"
 else
-set prompt="%B%{\033[38;30m%}%c03[%P]\>%{\033[0m%}%b"
+set prompt="%B%{\033[94m%}%c03[%P]%{\033[0m%}%b\>"
 endif
 
 ```
